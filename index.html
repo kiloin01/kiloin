@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kiloin – Jemput botol, cup plastik, dan minyak jelantah di Ponorogo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef6f7;--surface:#ffffff;--ink:#0e2b3b;--muted:#4d6674;--line:#c9dde1;--teal:#1b8a8f;--cap:#f5c518;--on-cap:#0e2b3b;--ok:#1c7a4a;--warn:#a4491b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1a23;--surface:#11262f;--ink:#e6f3f5;--muted:#9db8c1;--line:#244250;--teal:#4fc3c8;--ok:#6fd49a;--warn:#f0a27a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1a23;--surface:#11262f;--ink:#e6f3f5;--muted:#9db8c1;--line:#244250;--teal:#4fc3c8;--ok:#6fd49a;--warn:#f0a27a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Figtree",system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:"Bricolage Grotesque","Figtree",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--cap);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{padding:20px 0 0;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:26px;letter-spacing:-.5px}
+.logo span{display:inline-block;width:.55em;height:.55em;background:var(--cap);border-radius:50% 50% 30% 30%;margin-right:6px}
+.area{font-size:14px;color:var(--muted)}
+.hero{padding:36px 0 28px}
+h1{font-size:clamp(36px,9vw,56px);font-weight:800;letter-spacing:-1.5px;max-width:15ch}
+.lead{font-size:19px;color:var(--muted);max-width:46ch;margin:18px 0 0}
+.scale{background:var(--surface);border:2px solid var(--ink);border-radius:20px;padding:20px;margin-top:28px}
+.scale h2{font-size:22px;margin-bottom:4px}
+.sub{margin:0 0 14px;color:var(--muted);font-size:15px}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row b{font-weight:700}
+.row small{display:block;color:var(--muted);font-size:13px}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:40px;height:40px;border-radius:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;font-weight:700}
+.step button:active{background:var(--cap);color:var(--on-cap)}
+.step input{width:62px;height:40px;text-align:center;font:inherit;font-weight:700;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.gauge{margin-top:14px;padding-top:16px;border-top:2px solid var(--ink)}
+.track{position:relative;height:22px;background:var(--bg);border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--teal);transition:width .25s ease}
+.fill.ok{background:var(--ok)}
+.mark{position:absolute;top:-2px;bottom:-2px;width:3px;background:var(--cap);left:calc(100% - 3px)}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:6px}
+.total{font-family:"Bricolage Grotesque",sans-serif;font-size:28px;font-weight:800;margin-top:10px}
+.msg{margin:2px 0 0;font-size:15px}
+.msg.ok{color:var(--ok);font-weight:700}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-block;padding:14px 20px;border-radius:14px;font-weight:700;text-decoration:none;font-size:17px;border:2px solid var(--ink)}
+.btn.main{background:var(--cap);color:var(--on-cap)}
+.btn.alt{background:transparent;color:var(--ink)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+section h2{font-size:30px;font-weight:800;letter-spacing:-.8px;margin-bottom:14px}
+.two{display:grid;gap:14px}
+@media(min-width:640px){.two{grid-template-columns:1fr 1fr}}
+.box{padding:16px 18px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.box h3{font-size:19px;margin-bottom:2px}
+.price{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:30px;color:var(--teal);margin:2px 0 8px}
+.price span{font-size:15px;color:var(--muted);font-family:"Figtree",sans-serif;font-weight:500}
+.box ul{margin:0;padding-left:20px}
+.box li{margin:4px 0}
+.no{margin-top:14px;border-left:6px solid var(--warn)}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 52px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-family:"Bricolage Grotesque",sans-serif}
+ol.steps li::after{content:"";position:absolute;left:17px;top:40px;bottom:2px;width:2px;background:var(--line)}
+ol.steps li:last-child::after{display:none}
+ol.steps b{display:block}
+footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="logo"><span></span>Kiloin</div><div class="area">Kecamatan Ponorogo</div></header>
+
+  <div class="hero">
+    <h1>Botol dan minyak jelantahmu kami jemput dan timbang.</h1>
+    <p class="lead">Kumpulkan botol, cup plastik, dan minyak jelantah di rumah. Kami datang, menimbang di depanmu, dan membayar sesuai berat.</p>
+    <div class="scale" id="hitung">
+      <h2>Botol dan cup: sudah berapa kilo?</h2>
+      <p class="sub">Jemput mulai 3 kg. Belum cukup? Gabung dengan tetangga.</p>
+      <div id="rows"></div>
+      <div class="gauge">
+        <div class="track" role="img" aria-label="Progres menuju 3 kilogram"><div class="fill" id="fill"></div><div class="mark"></div></div>
+        <div class="meta"><span>0 kg</span><span>minimal jemput 3 kg</span></div>
+        <div class="total" id="total">0,0 kg</div>
+        <p class="msg" id="msg">Mulai isi jumlahnya di atas.</p>
+        <p class="note">Ini perkiraan. Berat asli ditimbang saat penjemputan.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn main wa" data-msg="Halo Kiloin, saya mau pesan jemput di Kecamatan Ponorogo. Alamat:" href="#" rel="noopener">Pesan jemput lewat WhatsApp</a>
+    </div>
+  </div>
+
+  <section id="harga">
+    <h2>Yang kami ambil</h2>
+    <div class="two">
+      <div class="box">
+        <h3>Botol dan cup plastik</h3>
+        <div class="price">Rp1.500 <span>/ kg</span></div>
+        <ul>
+          <li>Bening maupun berwarna</li>
+          <li>Tidak perlu dicuci, cukup dikosongkan</li>
+          <li>Tutup dan label boleh ikut</li>
+          <li>Minimal jemput 3 kg</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Minyak jelantah</h3>
+        <div class="price">Rp2.500 <span>/ kg</span></div>
+        <ul>
+          <li>1 liter sekitar 0,9 kg</li>
+          <li>Minimal jemput 5 liter (± 4,5 kg)</li>
+          <li>Wadah tertutup rapat dan diberi label “jelantah”</li>
+          <li>Jangan pakai wadah yang masih dipakai untuk minum</li>
+          <li>Tanpa air atau campuran oli</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box no"><b>Belum bisa diterima:</b> botol oli, pestisida atau bahan kimia, botol obat atau limbah medis, kaca, dan kaleng. Harga dapat berubah mengikuti pasar dan dikonfirmasi sebelum penjemputan.</div>
+  </section>
+
+  <section id="cara">
+    <h2>Cara kerjanya</h2>
+    <ol class="steps">
+      <li><b>Kumpulkan</b>Simpan botol dan cup di karung, jelantah di wadah tertutup.</li>
+      <li><b>Cek beratnya</b>Pakai penghitung di atas. Belum cukup? Ajak tetangga menggabung.</li>
+      <li><b>Pesan lewat WhatsApp</b>Kirim alamat dan perkiraan jumlah. Kami konfirmasi jadwal dan harga.</li>
+      <li><b>Ditimbang di tempat</b>Setiap orang ditimbang sendiri-sendiri, dicatat, lalu dibayar sesuai beratnya.</li>
+    </ol>
+  </section>
+
+  <section id="antar">
+    <h2>Antar sendiri</h2>
+    <p>Lebih suka mengantar? Kami ada di Kelurahan Cokromenggalan, Ponorogo. Lokasi pasti dikirim lewat WhatsApp setelah kita membuat janji.</p>
+    <a class="btn alt wa" data-msg="Halo Kiloin, saya mau antar sendiri. Boleh janjian jamnya?" href="#" rel="noopener">Atur janji antar</a>
+  </section>
+
+  <footer>Kiloin · Kecamatan Ponorogo, Jawa Timur<br>Nama, nomor, dan alamat yang kamu kirim hanya dipakai untuk penjemputan.</footer>
+</div>
+
+<script>
+var WA_NUMBER = "62895422232479";
+var ITEMS = [{n:"Botol 330 ml",g:11},{n:"Botol 600 ml",g:20},{n:"Botol 1,5 liter",g:40},{n:"Cup 16 oz",g:12}];
+var MIN_G = 3000, qty = ITEMS.map(function(){return 0;});
+var rows = document.getElementById("rows");
+ITEMS.forEach(function(it,i){
+  var d = document.createElement("div"); d.className = "row";
+  d.innerHTML = '<div><b>'+it.n+'</b><small>sekitar '+Math.round(1000/it.g)+' buah per kg</small></div>'+
+  '<div class="step"><button type="button" aria-label="Kurangi '+it.n+'">−</button><input type="number" inputmode="numeric" min="0" value="0" aria-label="Jumlah '+it.n+'"><button type="button" aria-label="Tambah '+it.n+'">+</button></div>';
+  var b = d.querySelectorAll("button"), inp = d.querySelector("input");
+  b[0].onclick = function(){ set(i,qty[i]-10); };
+  b[1].onclick = function(){ set(i,qty[i]+10); };
+  inp.oninput = function(){ set(i,parseInt(inp.value,10)||0,true); };
+  it.inp = inp; rows.appendChild(d);
+});
+function set(i,v,keep){ qty[i]=Math.max(0,Math.min(9999,v)); if(!keep) ITEMS[i].inp.value=qty[i]; render(); }
+function fmt(kg){ return kg.toFixed(1).replace(".",",")+" kg"; }
+function link(msg){ return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg); }
+function render(){
+  var g=0; ITEMS.forEach(function(it,i){ g+=qty[i]*it.g; });
+  var fill=document.getElementById("fill");
+  fill.style.width=Math.min(100,g/MIN_G*100)+"%"; fill.className="fill"+(g>=MIN_G?" ok":"");
+  document.getElementById("total").textContent=fmt(g/1000);
+  var m=document.getElementById("msg");
+  if(g===0){m.textContent="Mulai isi jumlahnya di atas.";m.className="msg";}
+  else if(g>=MIN_G){m.textContent="Sudah cukup untuk dijemput.";m.className="msg ok";}
+  else{m.textContent="Kurang "+fmt((MIN_G-g)/1000)+" lagi, atau gabung dengan tetangga.";m.className="msg";}
+  document.querySelector(".wa").href = link("Halo Kiloin, saya mau pesan jemput di Kecamatan Ponorogo." + (g>0 ? " Perkiraan berat botol/cup: "+fmt(g/1000)+"." : "") + " Alamat:");
+}
+document.querySelectorAll(".wa").forEach(function(a,i){ if(i>0) a.href = link(a.getAttribute("data-msg")); });
+render();
+</script>
+</body>
+</html>
